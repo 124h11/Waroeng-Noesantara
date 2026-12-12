@@ -1,0 +1,275 @@
+/* WARNOES COMPANY PROFILE — company.css */
+:root {
+  --yellow:#f3ed45; --red:#c8202e; --black:#171717;
+  --cream:#fffdf5; --white:#fff; --muted:#6f6f68;
+  --line:rgba(23,23,23,.14);
+  --body:"DM Sans",sans-serif; --display:"Oswald",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--cream);color:var(--black);font-family:var(--body);line-height:1.65}
+img{display:block;max-width:100%}
+a{color:inherit}
+.announcement-bar{min-height:42px;display:flex;align-items:center;justify-content:center;padding:9px 20px;background:var(--yellow);text-align:center}
+.announcement-bar p{margin:0;font:700 13px var(--display);letter-spacing:2px}
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(255,253,245,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav-container{width:min(90%,1440px);min-height:82px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.nav-logo,.logo{display:inline-flex;align-items:center;color:var(--black);font:700 35px/1 var(--display);letter-spacing:-1px;text-decoration:none}
+.nav-logo span,.logo span{color:var(--red)}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2vw,30px)}
+.nav-links a{position:relative;padding:8px 0;color:var(--black);font-size:12px;font-weight:700;letter-spacing:.6px;text-decoration:none;text-transform:uppercase;transition:.2s}
+.nav-links a:after{position:absolute;right:0;bottom:0;left:0;height:2px;background:var(--red);content:"";transform:scaleX(0);transform-origin:left;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--red)}
+.nav-links a:hover:after,.nav-links a.active:after{transform:scaleX(1)}
+.section{padding:105px max(7%,calc((100% - 1280px)/2))}
+.eyebrow{display:inline-block;margin-bottom:18px;color:var(--red);font:700 13px var(--display);letter-spacing:2px;text-transform:uppercase}
+.section-heading{max-width:900px;margin-bottom:50px}
+.section-heading h2,.positioning-content h2,.investor-header h2{margin:0;font:700 clamp(36px,5.2vw,68px)/1.08 var(--display);letter-spacing:-1px;text-transform:uppercase}
+.section-heading>p{max-width:650px;margin:20px 0 0;color:var(--muted);font-size:15px}
+.btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 22px;border:2px solid transparent;font-size:12px;font-weight:800;letter-spacing:1px;text-align:center;text-decoration:none;text-transform:uppercase;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:var(--yellow);color:var(--black)}
+.btn-primary:hover{background:var(--red);color:var(--white)}
+.btn-dark{background:var(--black);color:var(--white)}
+.btn-dark:hover{background:var(--yellow);color:var(--black)}
+
+/* Hero */
+.page-hero{min-height:640px;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;background:var(--yellow)}
+.page-hero-content{align-self:center;padding:90px 7vw 90px max(7vw,calc((100vw - 1280px)/2))}
+.page-hero h1{margin:0;font:700 clamp(48px,6.3vw,86px)/.99 var(--display);letter-spacing:-1.8px;text-transform:uppercase}
+.page-hero h1 span{color:var(--red)}
+.page-hero-content>p{max-width:490px;margin:27px 0 32px;color:#39392f;font-size:16px}
+.page-hero-image{position:relative;min-height:640px;overflow:hidden;background:#ded8c7}
+.page-hero-image img{width:100%;height:100%;min-height:640px;object-fit:cover}
+.page-hero-image:after{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.08),transparent 35%);content:"";pointer-events:none}
+
+/* Company story */
+.company-intro{background:var(--cream)}
+.company-intro-grid{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:70px}
+.company-intro-text{max-width:590px}
+.company-intro-text p{margin:0 0 20px;color:#62625b;font-size:15px}
+.company-intro-text .large-paragraph{margin-bottom:26px;color:var(--black);font-size:clamp(21px,2.2vw,29px);font-weight:600;line-height:1.4}
+.company-intro-text strong{color:var(--red)}
+.company-intro-visual{position:relative;min-height:500px;background:#e4dfd1}
+.company-intro-visual img{width:100%;height:500px;object-fit:cover}
+.image-caption{position:absolute;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 24px;background:var(--black);color:var(--white)}
+.image-caption strong{color:var(--yellow);font:700 20px var(--display);letter-spacing:1px}
+.image-caption span{font-size:12px;text-align:right}
+
+/* Vision and mission */
+.vision-section{background:var(--yellow)}
+.vision-card{max-width:1000px;padding:clamp(30px,5vw,65px);background:var(--black);color:var(--white)}
+.card-number{color:var(--yellow);font:700 13px var(--display);letter-spacing:2px}
+.vision-card h3{max-width:850px;margin:22px 0 0;font:700 clamp(29px,4.2vw,53px)/1.16 var(--display);text-transform:uppercase}
+.mission-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.mission-card{min-height:245px;padding:27px 24px;background:var(--cream);border:1px solid rgba(23,23,23,.12)}
+.mission-card>span{color:var(--red);font:700 17px var(--display)}
+.mission-card h3{margin:25px 0 12px;font:700 22px/1.2 var(--display);text-transform:uppercase}
+.mission-card p{margin:0;color:var(--muted);font-size:13px}
+
+/* Brand positioning */
+.positioning-section{display:grid;grid-template-columns:1fr .9fr;align-items:center;gap:70px;background:var(--black);color:var(--white)}
+.positioning-content h2{font-size:clamp(38px,5vw,65px)}
+.positioning-content p{max-width:570px;color:#c5c5c0;font-size:15px}
+.positioning-note{display:block;margin-top:30px;padding-left:14px;border-left:3px solid var(--yellow);color:#aaa;font-size:11px;font-style:italic}
+.positioning-image{min-height:470px;overflow:hidden;background:#333}
+.positioning-image img{width:100%;height:470px;object-fit:cover}
+
+/* Business model */
+.business-model-section{background:#f2eee3}
+.business-model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.business-model-card{min-height:310px;display:flex;flex-direction:column;align-items:flex-start;padding:32px;background:var(--white);border:1px solid var(--line);transition:.25s}
+.business-model-card:hover{transform:translateY(-7px);box-shadow:0 18px 35px rgba(0,0,0,.08)}
+.model-icon{width:52px;height:52px;display:grid;place-items:center;background:var(--yellow);font:700 20px var(--display)}
+.business-model-card h3{margin:30px 0 10px;font:700 26px/1.2 var(--display);text-transform:uppercase}
+.business-model-card p{margin:0 0 25px;color:var(--muted);font-size:14px}
+.business-model-card>span{margin-top:auto;color:var(--red);font:700 11px var(--display);letter-spacing:1.5px}
+.section-disclaimer{max-width:800px;margin:28px 0 0;color:var(--muted);font-size:11px;font-style:italic}
+
+/* Timeline */
+.timeline-section{background:var(--cream)}
+.timeline{max-width:950px;margin:auto;border-left:2px solid var(--yellow)}
+.timeline-item{position:relative;display:grid;grid-template-columns:145px 1fr;gap:35px;padding:0 0 48px 38px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item:before{position:absolute;top:6px;left:-9px;width:16px;height:16px;border:3px solid var(--cream);border-radius:50%;background:var(--red);content:""}
+.timeline-year{color:var(--red);font:700 22px var(--display);letter-spacing:1px}
+.timeline-content h3{margin:0 0 8px;font:700 25px var(--display);text-transform:uppercase}
+
+
+/* =====================================
+   WARNOES FOOTER
+===================================== */
+
+.site-footer {
+    width: 100%;
+    background: #171717 !important;
+    color: #bdbdbd;
+    font-family: "DM Sans", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.site-footer * {
+    box-sizing: border-box;
+}
+
+.footer-main {
+    width: min(100% - 96px, 1615px);
+    margin: 0 auto;
+    padding: 105px 0 80px;
+
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 0.9fr;
+    gap: 70px;
+}
+
+/* BRAND */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 30px;
+
+    color: #fff !important;
+    text-decoration: none !important;
+
+    font-family: "Oswald", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.footer-logo span {
+    color: #c92330;
+}
+
+.footer-brand p {
+    max-width: 440px;
+    margin: 0;
+
+    color: #bdbdbd;
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+}
+
+.footer-links h4 {
+    margin: 0 0 22px;
+
+    color: #f3ed45;
+    font-family: "Oswald", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footer-links a {
+    color: #bdbdbd !important;
+    text-decoration: none !important;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+
+    transition: color 0.25s ease;
+}
+
+.footer-links a:hover {
+    color: #f3ed45 !important;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+    width: min(100% - 96px, 1615px);
+    margin: 0 auto;
+
+    padding: 38px 0;
+    border-top: 1px solid #3a3a3a;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: #929292;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .footer-main {
+        width: calc(100% - 60px);
+        grid-template-columns: 1.2fr 1fr;
+        gap: 50px 35px;
+        padding: 75px 0 60px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        width: calc(100% - 60px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 560px) {
+    .footer-main {
+        width: calc(100% - 40px);
+        grid-template-columns: 1fr;
+        gap: 42px;
+        padding: 60px 0 45px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-logo {
+        font-size: 42px;
+    }
+
+    .footer-brand p {
+        font-size: 16px;
+    }
+
+    .footer-links a {
+        font-size: 16px;
+    }
+
+    .footer-bottom {
+        width: calc(100% - 40px);
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding: 28px 0;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}

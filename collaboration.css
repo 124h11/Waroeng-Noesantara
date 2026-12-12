@@ -1,0 +1,1035 @@
+:root {
+    --collab-yellow: #F3ED45;
+    --collab-red: #C92330;
+    --collab-ink: #171717;
+    --collab-paper: #FFFEF8;
+    --collab-gray: #6B6B6B;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.collab-hero,
+.collab-intro,
+.collab-options,
+.community-section,
+.business-collaboration,
+.collab-final-cta {
+    width: 100%;
+}
+
+.collab-hero h1,
+.collab-intro h2,
+.collab-options h2,
+.collab-card h3,
+.community-content h2,
+.business-collaboration h2,
+.collab-final-cta h2 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.collab-hero p,
+.collab-intro p,
+.collab-options p,
+.collab-card p,
+.community-content p,
+.business-collaboration p,
+.collab-final-cta p {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.collab-hero a,
+.collab-card a,
+.community-content a,
+.business-collaboration a,
+.collab-final-cta a {
+    text-decoration: none;
+}
+
+
+
+.collab-hero .btn-primary,
+.community-content .btn-primary,
+.collab-final-cta .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--collab-yellow);
+    color: var(--collab-ink);
+    padding: 15px 27px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.collab-hero .btn-primary:hover,
+.community-content .btn-primary:hover,
+.collab-final-cta .btn-primary:hover {
+    background: var(--collab-red);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.business-collaboration .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 27px;
+    background: var(--collab-ink);
+    color: var(--collab-paper);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+
+.business-collaboration .btn-secondary:hover {
+    background: var(--collab-yellow);
+    color: var(--collab-ink);
+    transform: translateY(-4px);
+}
+
+.collab-hero {
+    position: relative;
+    min-height: 560px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    background: var(--collab-yellow);
+    overflow: hidden;
+}
+
+.collab-hero-content {
+    width: min(100%, 1100px);
+    padding: 115px 8vw 125px;
+    position: relative;
+    z-index: 2;
+}
+
+.collab-hero .eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.collab-hero h1 {
+    font-size: clamp(60px, 7.5vw, 110px);
+    margin: 0 0 28px;
+    color: var(--collab-ink);
+}
+
+.collab-hero h1 span {
+    color: var(--collab-red);
+}
+
+.collab-hero-description {
+    max-width: 440px;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.collab-hero-decoration {
+    position: absolute;
+    bottom: 25px;
+    left: 7vw;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+.collab-intro {
+    padding: 120px 8%;
+    display: grid;
+    grid-template-columns: 0.5fr 1.5fr;
+    gap: 60px;
+    background: var(--collab-paper);
+}
+
+.section-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.section-label span {
+    font-family: 'Oswald', sans-serif;
+    font-size: 25px;
+    color: var(--collab-red);
+    font-weight: 700;
+}
+
+.section-label p {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-top: 8px;
+}
+
+.collab-intro-content {
+    max-width: 850px;
+}
+
+.collab-intro h2 {
+    font-size: clamp(40px, 5.5vw, 72px);
+    margin: 0 0 30px;
+}
+
+.collab-intro h2 span {
+    color: var(--collab-red);
+}
+
+.collab-intro-content > p {
+    max-width: 650px;
+    color: var(--collab-gray);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+
+.collab-options {
+    padding: 110px 8%;
+    background: #F4F1E8;
+}
+
+.collab-options .section-heading {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.collab-options .eyebrow,
+.community-content .eyebrow,
+.business-collaboration .eyebrow,
+.collab-final-cta .eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.collab-options h2 {
+    font-size: clamp(48px, 6vw, 78px);
+    margin: 0 0 25px;
+}
+
+.collab-options h2 span {
+    color: var(--collab-red);
+}
+
+.collab-options .section-heading > p:last-child {
+    color: var(--collab-gray);
+    line-height: 1.8;
+    max-width: 530px;
+    font-size: 14px;
+}
+
+.collab-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.collab-card {
+    position: relative;
+    padding: 38px 30px;
+    min-height: 390px;
+    background: var(--collab-paper);
+    border: 1px solid rgba(23, 23, 23, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.collab-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 10px 10px 0 var(--collab-yellow);
+}
+
+.collab-card-number {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    color: #999;
+}
+
+.collab-card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--collab-yellow);
+    color: var(--collab-ink);
+    font-size: 27px;
+    margin-bottom: 35px;
+}
+
+.collab-card-category {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    color: var(--collab-red);
+    margin-bottom: 15px;
+}
+
+.collab-card h3 {
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 0 0 20px;
+}
+
+.collab-card > p:not(.collab-card-category) {
+    color: var(--collab-gray);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.collab-card-link {
+    margin-top: auto;
+    padding-bottom: 7px;
+    border-bottom: 2px solid var(--collab-yellow);
+    color: var(--collab-ink);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+.collab-card-link:hover {
+    color: var(--collab-red);
+    border-color: var(--collab-red);
+}
+
+
+.community-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 430px;
+    background: var(--collab-red);
+    color: white;
+}
+
+.community-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 8%;
+}
+
+.community-content .eyebrow {
+    color: var(--collab-yellow);
+}
+
+.community-content h2 {
+    font-size: clamp(42px, 5vw, 65px);
+    margin: 0 0 25px;
+}
+
+.community-content h2 span {
+    color: var(--collab-yellow);
+}
+
+.community-content > p:not(.eyebrow) {
+    max-width: 460px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 30px;
+}
+
+
+
+.business-collaboration {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+    padding: 120px 8%;
+    background: var(--collab-paper);
+}
+
+.business-collaboration-content {
+    max-width: 650px;
+}
+
+.business-collaboration h2 {
+    font-size: clamp(48px, 6vw, 78px);
+    margin: 0 0 30px;
+}
+
+.business-collaboration h2 span {
+    color: var(--collab-red);
+}
+
+.business-collaboration-content > p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--collab-gray);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.business-collaboration .btn-secondary {
+    margin-top: 15px;
+}
+
+.business-collaboration small {
+    display: block;
+    max-width: 450px;
+    margin-top: 18px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.7;
+    color: var(--collab-gray);
+}
+
+.business-collaboration-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.business-visual-box {
+    width: 100%;
+    max-width: 420px;
+    min-height: 420px;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: var(--collab-yellow);
+    transform: rotate(2deg);
+    box-shadow: 15px 15px 0 var(--collab-ink);
+}
+
+.business-visual-box span {
+    font-family: 'Oswald', sans-serif;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.business-visual-box span:nth-child(even) {
+    color: var(--collab-red);
+    font-size: 30px;
+}
+
+.business-visual-box strong {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(28px, 3.5vw, 43px);
+    text-align: center;
+    line-height: 1.1;
+}
+
+
+.collab-final-cta {
+    padding: 120px 8%;
+    text-align: center;
+    background: var(--collab-ink);
+    color: white;
+}
+
+.collab-final-cta .eyebrow {
+    color: var(--collab-yellow);
+}
+
+.collab-final-cta h2 {
+    font-size: clamp(60px, 8vw, 105px);
+    margin: 0 0 25px;
+}
+
+.collab-final-cta h2 span {
+    color: var(--collab-yellow);
+}
+
+.collab-final-cta > p:not(.eyebrow) {
+    max-width: 500px;
+    margin: 0 auto 35px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+
+@media (max-width: 1024px) {
+
+    .collab-hero {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 520px;
+    }
+
+    .collab-hero-content {
+        padding: 80px 6%;
+    }
+.collab-intro {
+        padding: 90px 6%;
+        gap: 35px;
+    }
+
+    .collab-options {
+        padding: 90px 6%;
+    }
+
+    .collab-card-grid {
+        gap: 15px;
+    }
+
+    .collab-card {
+        padding: 30px 22px;
+    }
+
+    .community-content {
+        padding: 60px 7%;
+    }
+
+    .business-collaboration {
+        padding: 90px 6%;
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .collab-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        min-height: auto;
+    }
+
+    .collab-hero-content {
+        padding: 90px 7% 65px;
+    }
+
+    .collab-hero h1 {
+        font-size: clamp(58px, 13vw, 85px);
+    }
+.collab-hero-decoration {
+        display: none;
+    }
+
+    .collab-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 75px 7%;
+    }
+
+    .collab-intro h2 {
+        font-size: 48px;
+    }
+
+    .collab-options {
+        padding: 75px 7%;
+    }
+
+    .collab-options h2 {
+        font-size: 55px;
+    }
+
+    .collab-card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .collab-card {
+        min-height: 340px;
+        padding: 35px 28px;
+    }
+
+    .community-section {
+        grid-template-columns: 1fr;
+    }
+.community-content {
+        padding: 75px 7%;
+    }
+
+    .community-content h2 {
+        font-size: 48px;
+    }
+
+    .business-collaboration {
+        grid-template-columns: 1fr;
+        padding: 80px 7%;
+    }
+
+    .business-collaboration h2 {
+        font-size: 55px;
+    }
+
+    .business-visual-box {
+        min-height: 350px;
+        max-width: 100%;
+    }
+
+    .collab-final-cta {
+        padding: 90px 7%;
+    }
+
+    .collab-final-cta h2 {
+        font-size: 65px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .collab-hero-content {
+        padding-top: 75px;
+    }
+
+    .collab-hero h1 {
+        font-size: 55px;
+    }
+
+    .collab-intro h2,
+    .collab-options h2,
+    .community-content h2,
+    .business-collaboration h2 {
+        font-size: 43px;
+    }
+
+    .collab-card {
+        padding: 30px 23px;
+    }
+
+    .business-visual-box {
+        min-height: 300px;
+        padding: 25px;
+    }
+
+    .business-visual-box span {
+        font-size: 38px;
+    }
+
+    .collab-final-cta h2 {
+        font-size: 55px;
+    }
+
+}
+
+
+/* =========================================================
+   PAGE FOUNDATION
+   Scoped page styling so Collaboration remains presentable
+   even if the shared style.css is missing or not loaded.
+========================================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    color: var(--collab-ink);
+    background: var(--collab-paper);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: var(--collab-paper);
+    border-bottom: 1px solid rgba(23, 23, 23, 0.10);
+}
+
+.site-header .navbar {
+    width: min(100% - 64px, 1280px);
+    min-height: 82px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.site-header .logo,
+.site-footer .logo {
+    display: inline-flex;
+    align-items: baseline;
+    color: var(--collab-ink);
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    white-space: nowrap;
+}
+
+.site-header .logo span,
+.site-footer .logo span {
+    color: var(--collab-red);
+}
+
+.site-header .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(18px, 2.2vw, 34px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-header .nav-links li {
+    margin: 0;
+    padding: 0;
+}
+
+.site-header .nav-links a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 0;
+    color: var(--collab-ink);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.35px;
+    transition: color 0.2s ease;
+}
+
+.site-header .nav-links a::after {
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    height: 2px;
+    background: var(--collab-red);
+    content: "";
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease;
+}
+
+.site-header .nav-links a:hover,
+.site-header .nav-links a.active {
+    color: var(--collab-red);
+}
+
+.site-header .nav-links a:hover::after,
+.site-header .nav-links a.active::after {
+    transform: scaleX(1);
+}
+
+.site-header .menu-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid rgba(23, 23, 23, 0.18);
+    border-radius: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.site-header .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+    background: var(--collab-ink);
+}
+
+/* =========================================================
+   HERO — controlled laptop and desktop proportions
+========================================================= */
+
+.collab-hero {
+    min-height: 0;
+    padding: 0;
+}
+
+.collab-hero-content {
+    width: min(100%, 1280px);
+    padding: clamp(76px, 8vw, 112px) 7.5% clamp(88px, 9vw, 120px);
+}
+
+.collab-hero h1 {
+    max-width: 1050px;
+    font-size: clamp(54px, 6.1vw, 88px);
+    line-height: 0.99;
+    letter-spacing: -1.8px;
+    overflow-wrap: normal;
+}
+
+.collab-hero .eyebrow {
+    margin-bottom: 22px;
+}
+
+.collab-hero-description {
+    max-width: 520px;
+    font-size: 14px;
+}
+
+.collab-hero-decoration {
+    bottom: 25px;
+    left: 7.5%;
+}
+
+/* Keep section widths and spacing balanced on wide screens. */
+.collab-intro,
+.collab-options,
+.business-collaboration,
+.collab-final-cta {
+    padding-left: max(7.5%, calc((100% - 1280px) / 2));
+    padding-right: max(7.5%, calc((100% - 1280px) / 2));
+}
+
+.community-content {
+    padding-left: clamp(48px, 7vw, 110px);
+    padding-right: clamp(48px, 7vw, 110px);
+}
+
+/* =========================================================
+   FOOTER — self-contained styling
+========================================================= */
+
+.site-footer {
+    width: 100%;
+    padding: 72px max(7.5%, calc((100% - 1280px) / 2)) 0;
+    background: #171717;
+    color: #fff;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.site-footer .footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 0.9fr;
+    gap: 64px;
+    padding-bottom: 58px;
+}
+
+.site-footer .footer-brand {
+    max-width: 370px;
+}
+
+.site-footer .logo {
+    margin-bottom: 18px;
+    color: #fff;
+    font-size: 34px;
+}
+
+.site-footer .footer-brand p {
+    max-width: 330px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.site-footer .footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.site-footer .footer-links h4 {
+    margin: 7px 0 12px;
+    color: var(--collab-yellow);
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.site-footer .footer-links a {
+    color: rgba(255, 255, 255, 0.72);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.site-footer .footer-links a:hover {
+    color: var(--collab-yellow);
+    transform: translateX(3px);
+}
+
+.site-footer .footer-bottom {
+    min-height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.site-footer .footer-bottom p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+    .site-header .navbar {
+        width: min(100% - 44px, 1280px);
+        min-height: 74px;
+    }
+
+    .site-header .nav-links {
+        gap: 17px;
+    }
+
+    .site-header .nav-links a {
+        font-size: 11px;
+    }
+
+    .collab-hero h1 {
+        font-size: clamp(52px, 7.2vw, 70px);
+    }
+
+    .site-footer .footer-main {
+        grid-template-columns: 1.2fr 0.8fr 0.9fr;
+        gap: 32px;
+    }
+}
+
+/* =========================================================
+   MOBILE NAVIGATION AND LAYOUT
+========================================================= */
+
+@media (max-width: 700px) {
+    .site-header .navbar {
+        position: relative;
+        width: calc(100% - 40px);
+        min-height: 70px;
+    }
+
+    .site-header .logo {
+        font-size: 27px;
+    }
+
+    .site-header .menu-toggle {
+        display: block;
+    }
+
+    .site-header .nav-links {
+        position: absolute;
+        top: 100%;
+        right: -20px;
+        left: -20px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px 20px;
+        background: var(--collab-paper);
+        border-bottom: 1px solid rgba(23, 23, 23, 0.12);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .site-header .nav-links.active {
+        display: flex;
+    }
+
+    .site-header .nav-links li {
+        width: 100%;
+    }
+
+    .site-header .nav-links a {
+        display: block;
+        padding: 12px 0;
+        font-size: 13px;
+    }
+
+    .site-header .nav-links a::after {
+        display: none;
+    }
+
+    .collab-hero-content {
+        padding: 76px 7% 88px;
+    }
+
+    .collab-hero h1 {
+        font-size: clamp(45px, 11vw, 68px);
+        letter-spacing: -1px;
+    }
+
+    .collab-hero-decoration {
+        left: 7%;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .collab-intro,
+    .collab-options,
+    .business-collaboration,
+    .collab-final-cta {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .community-content {
+        padding: 70px 7%;
+    }
+
+    .site-footer {
+        padding: 58px 7% 0;
+    }
+
+    .site-footer .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 24px;
+    }
+
+    .site-footer .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .site-footer .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 9px;
+        padding: 18px 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .collab-hero h1 {
+        font-size: 43px;
+    }
+
+    .site-footer .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer .footer-brand {
+        grid-column: auto;
+    }
+
+    .site-footer .footer-bottom p {
+        font-size: 9px;
+    }
+}
